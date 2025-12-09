@@ -1,0 +1,313 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Skye Baxter - Animation Portfolio">
+    <meta name="author" content="Skye Baxter">
+    <meta name="keywords" content="Skye, Baxter, Animation, Reel, Motion Graphics, Generalist">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" type="image/x-icon" href="img/Skye_Logo.svg" />
+    <link href="Skye.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.typekit.net/yku1nyw.css">
+    <script src="SkyeBaxter.js"></script>
+
+    <!-- three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.164.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <title>Skye Baxter :)</title>
+
+    <style>
+        .content_grid {
+            display: grid;
+            grid-template-columns: 45% 55%;
+            margin-top: 250px;
+            padding: 40px;
+        }
+
+        #cube_container {
+            width: 100%;
+            height: 600px;
+            border-radius: 20px;
+        }
+
+        #anim_section {
+            padding: 20px;
+        }
+
+        .breakdown_button {
+            background-color: #0251a3;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            font-size: 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .breakdown_list {
+            font-size: 22px;
+            margin-top: 20px;
+            display: none;
+            text-align: left;
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border-radius: 20px;
+            border: 6px solid #0251a3;
+        }
+    </style>
+</head>
+
+<body style="min-height: 900px;">
+    <div class="container">
+
+        <!-- ====== HEADER (same as art.html/about.html) ====== -->
+        <div id="tabs">
+            <a href="technical.html">
+                <div class="TECH_container">
+                    <div class="popdown" id="TECH_tab" style=" left: 200px; top: -32px">
+                        <h2 style="padding-top: 8px;">TECH</h2>
+                    </div>
+                </div>
+            </a>
+
+            <a href="art.html">
+                <div class="ART_container">
+                    <div class="popdown" id="ART_tab" style=" left: 400px; top: -40px">
+                        <h2 style="padding-top: 8px;">ART</h2>
+                    </div>
+                </div>
+            </a>
+
+            <a href="about.html">
+                <div class="ABOUT_container">
+                    <div class="popdown" id="ABOUT_tab" style=" left: 600px; top: -51px">
+                        <h2 style="padding-top: 8px;">ABOUT</h2>
+                    </div>
+                </div>
+            </a>
+
+            <div id="dropdown_menu">
+                <a href="technical.html">
+                    <div id="TECH_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">TECH</h2>
+                    </div>
+                </a>
+                <a href="art.html">
+                    <div id="ART_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ART</h2>
+                    </div>
+                </a>
+                <a href="about.html">
+                    <div id="ABOUT_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ABOUT</h2>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <header>
+            <div id="ANIM_tab" style="top: 50px; left:45%;">
+                <h2>ANIM</h2>
+            </div>
+            <div class="header_name"><a href="index.html" style="color: inherit">SKYE BAXTER</a></div>
+
+            <div id="dropdown_symbol" onclick="dropDown()">
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+            </div>
+        </header>
+
+        <!-- ================= CONTENT GRID ================= -->
+        <div class="content_grid">
+
+            <!-- ========== LEFT: ROTATABLE CUBE ========== -->
+            <div id="cube_container"></div>
+
+            <!-- ========== RIGHT: CONTENT THAT SWITCHES ========== -->
+            <div id="anim_section">
+
+                <!-- GENERALIST SECTION -->
+                <div id="generalist_section">
+                    <h2 style="color:#0251a3;">GENERALIST</h2>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/7y-7Bva3S90?si=-LV46W887cyWyWSr"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                    <button class="breakdown_button" onclick="toggleBreakdown('gen_breakdown_images')">
+                        Show Breakdown
+                    </button>
+
+                    <div id="gen_breakdown_images" style="display:none; margin-top:20px;">
+                            <img src="img/Baxter_Breakdown_Generalist_Page_1.png"
+                                style="width:100%; margin-bottom:20px;">
+                            <img src="img/Baxter_Breakdown_Generalist_Page_2.png"
+                                style="width:100%; margin-bottom:20px;">
+                            <img src="img/Baxter_Breakdown_Generalist_Page_3.png" style="width:100%;">
+                        </div>
+                </div>
+
+                         <!-- MOTION GRAPHICS SECTION -->
+                    <div id="mograph_section" style="display:none;">
+                        <h2 style="color:#0251a3;">MOTION GRAPHICS</h2>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/nFo8wa17i4w?si=KkmvoP5DY0mAD3Q-"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                        <button class="breakdown_button" onclick="toggleBreakdown('mg_breakdown_images')">
+                            Show Breakdown
+                        </button>
+
+                        <div id="mg_breakdown_images" style="display:none; margin-top:20px;">
+                            <img src="img/Baxter_Breakdown_MotionGFX_Page_1.png"
+                                style="width:100%; margin-bottom:20px;">
+                            <img src="img/Baxter_Breakdown_MotionGFX_Page_2.png"
+                                style="width:100%; margin-bottom:20px;">
+                            <img src="img/Baxter_Breakdown_MotionGFX_Page_3.png" style="width:100%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- hidden overlay -->
+        <div id="darken"></div>
+
+    </div>
+
+    <!-- ======================= JS ======================= -->
+    <script type="module">
+        import * as THREE from 'three';
+
+        const container = document.getElementById('cube_container');
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(50, container.clientWidth / container.clientHeight, 0.1, 1000);
+        camera.position.z = 4;
+        // scene.background = new THREE.Color(1, .81, .25);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setClearColor(0x000000, 0);
+        container.appendChild(renderer.domElement);
+
+        // ---- Function to create a text texture face ----
+        function makeTextTexture(text) {
+            const canvas = document.createElement('canvas');
+            canvas.width = 512;
+            canvas.height = 512;
+
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#0251a3';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 60px futura-pt';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text, canvas.width / 2, canvas.height / 2);
+
+            const tex = new THREE.CanvasTexture(canvas);
+            return new THREE.MeshBasicMaterial({ map: tex });
+        }
+
+        // ---- Cube face labels ----
+        const materials = [
+            makeTextTexture("Generalist"),  // +X
+            makeTextTexture("MoGraph"),     // -X
+            makeTextTexture("Side 3"),
+            makeTextTexture("Side 4"),
+            makeTextTexture("Side 5"),
+            makeTextTexture("Side 6")
+        ];
+
+        const geometry = new THREE.BoxGeometry(2, 2, 2);
+        const cube = new THREE.Mesh(geometry, materials);
+        scene.add(cube);
+
+        // ---- Mouse drag rotation ----
+        let isDragging = false;
+        let prevX = 0;
+        let prevY = 0;
+
+        container.addEventListener('mousedown', e => {
+            isDragging = true;
+            prevX = e.clientX;
+            prevY = e.clientY;
+        });
+
+        window.addEventListener('mouseup', () => isDragging = false);
+
+        window.addEventListener('mousemove', e => {
+            if (isDragging) {
+                let dx = (e.clientX - prevX) * 0.01;
+                let dy = (e.clientY - prevY) * 0.01;
+                cube.rotation.y += dx;
+                cube.rotation.x += dy;
+                prevX = e.clientX;
+                prevY = e.clientY;
+
+                updateSection();
+            }
+        });
+
+        // ---- Determine which face points forward ----
+        function updateSection() {
+            const vector = new THREE.Vector3(0, 0, 1);
+            vector.applyEuler(cube.rotation);
+
+            // Face thresholds
+            if (vector.x > 0.7) {
+                showMograph();
+            }
+            else if (vector.x < -0.7) {
+                showGeneralist();
+            }
+        }
+
+        function showGeneralist() {
+            document.getElementById("generalist_section").style.display = "block";
+            document.getElementById("mograph_section").style.display = "none";
+        }
+
+        function showMograph() {
+            document.getElementById("generalist_section").style.display = "none";
+            document.getElementById("mograph_section").style.display = "block";
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            renderer.render(scene, camera);
+        }
+        animate();
+    </script>
+
+    <script>
+        function toggleBreakdown(id) {
+            const box = document.getElementById(id);
+            box.style.display = (box.style.display === "none") ? "block" : "none";
+            console.log("Toggling breakdown...");
+        }
+    </script>
+
+</body>
+
+</html>

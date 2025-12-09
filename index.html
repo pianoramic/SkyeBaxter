@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Skye Baxter's portfolio and showcase of her work.">
+    <meta name="author" content="Skye Baxter">
+    <meta name="keywords" content="Skye, Baxter, Portfolio, Demo, Reel, Animation">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="img/Skye_Logo.svg" />
+
+    <link href="Skye.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.typekit.net/yku1nyw.css"> <!--fonts-->
+
+    <title>Skye Baxter :)</title>
+
+    <!--jQuery-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!--three.js-->
+    <script type="importmap"> {
+        "imports": {
+             "three": "https://cdn.jsdelivr.net/npm/three@0.164.0/build/three.module.js",
+             "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.0/examples/jsm/"
+        }
+    }</script>
+
+
+
+    <script type="module" src="SkyeBaxter.js"></script>
+    <script type="text/javascript" src="Common/webgl-utils.js"></script>
+    <script type="text/javascript" src="Common/initShaders.js"></script>
+    <script type="text/javascript" src="Common/MV.js"></script>
+</head>
+
+<!--------- LANDING PAGE ---------->
+
+<body id="landing">
+    <!--Container acts as the "canvas" or frame
+    that defines the border-->
+    <div class="container">
+        <!--NAME AND BOX-->
+        <div id="title_card">
+            <h3 style="position: absolute; top: -20.5%; left: 3.5%; transform: rotate(-3.5deg);">PianoramicArt@gmail.com
+            </h3>
+            <div id="name_plate">
+                <div id="main_name"> SKYE<br>BAXTER</div>
+            </div>
+            <a href="animation.html">
+                <div class="backer" id="ANIM_plate" style="left:13%;top:85%;justify-content: center;">
+                    <h2>ANIM</h2>
+                </div>
+            </a>
+            <a href="technical.html">
+            <div class="backer" id="TECH_plate" style="left:40%;top:85%">
+                <h2>TECH</h2>
+            </div>
+            </a>
+            <a href="art.html">
+            <div class="backer" id="ART_plate" style="left:67%;top:87%">
+                <h2>ART</h2>
+            </div>
+            </a>
+
+            <div class="icons">
+                <a href="https://youtube.com/@pianoramic?si=CPYmDiKKG6G1EG8w" target="_blank"><img
+                        src="img/YouTube_Icon.svg" alt="YouTube" style="width:50%; top: -10%;" class="grow"></a>
+                <a href="https://www.instagram.com/pianoramic?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    target="_blank"><img src="img/Instagram_Icon.svg" alt="Instagram" style="width:60%; left: 10%;"
+                        class="grow"></a>
+                <a href="https://www.linkedin.com/in/Skye-Baxter-/" target="_blank"><img src="img/LinkedIn_Icon.svg"
+                        alt="LinkedIn" style="width:70%; left:-20%;" class="grow"></a>
+                <a href="about.html"><img src="img/Resume_Icon.svg" alt="About Me" style="width:100%; left:-80%;" class="grow"></a>
+            </div>
+        </div>
+        <div id="landing_header"></div>
+        <div id="landing_footer"></div>
+        <div id="border_left"></div>
+        <div id="border_right"></div>
+    </div>
+
+</body>
+
+</html>

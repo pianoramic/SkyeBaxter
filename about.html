@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Skye Baxter's showcase of her 2D,3D, and motion graphics animation work.">
+    <meta name="author" content="Skye Baxter">
+    <meta name="keywords" content="Skye, Baxter, Portfolio, Demo, Reel, Animation">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="img/Skye_Logo.svg" />
+
+    <link href="Skye.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.typekit.net/yku1nyw.css"> <!--fonts-->
+    <script src="SkyeBaxter.js"></script>
+
+    <title>Skye Baxter :)</title>
+
+    <!--jQuery-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!--three.js-->
+    <script type="importmap"> {
+        "imports": {
+             "three": "https://cdn.jsdelivr.net/npm/three@0.164.0/build/three.module.js",
+             "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.0/examples/jsm/"
+        }
+    }</script>
+</head>
+
+<body style="min-height:900px;">
+    <div class="container">
+        <div class="side_by_side">
+            <div id="grid_one">
+                <div id="headshot">
+                    <img id="skye_photo" src="img/Skye_Headshot.png" alt="Photo of Skye Baxter"
+                        onclick="switchPhotos()">
+                    <img id="skye_icon" src="img/Skye_Logo.svg" alt="Drawing of Skye Baxter" onclick="switchPhotos()">
+                </div>
+                <div class="socials">
+                    <a href="https://www.instagram.com/pianoramic?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank"><img src="img/Instagram_Icon.svg" alt="Instagram" style="width:50px;"
+                            class="grow"></a>
+                    <a href="https://youtube.com/@pianoramic?si=CPYmDiKKG6G1EG8w" target="_blank"><img
+                            src="img/YouTube_Icon.svg" alt="YouTube" style="width:50px;" class="grow"></a>
+                    <a href="https://www.linkedin.com/in/Skye-Baxter-/" target="_blank"><img src="img/LinkedIn_Icon.svg"
+                            alt="LinkedIn" style="width:48px;" class="grow"></a>
+                </div>
+                <p style=" margin:50px; margin-bottom: 0; margin-top: 10px;">Hi! I'm a technical animator with a
+                    focus
+                    on design for
+                    music. Come get to know me here or stalk me on my socials!</p>
+                <a href="pdf/SkyeBaxter_Resume.pdf" alt="resume download button" download>
+                    <div id="download">
+                        <h2 style="font-size: 20px;">Download my RESUME!</h2>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <img id="resume" src="img/SkyeBaxter_Resume.png" alt="Skye Baxter's resume" onclick="isolate('resume')">
+            </div>
+        </div>
+        <!--Header   NOTE: THE SEMANTICS ARE NOT CORRECT!!! CHANGE THIS!!!------->
+        <div id="tabs">
+            <a href="technical.html">
+                <div class="TECH_container">
+                    <div class="popdown" id="TECH_tab" style=" left: 200px; top: -32px">
+                        <h2 style="padding-top: 8px;">TECH</h2>
+                    </div>
+                </div>
+            </a>
+            <a href="art.html">
+                <div class="ART_container">
+                    <div class="popdown" id="ART_tab" style=" left: 400px; top: -40px">
+                        <h2 style="padding-top: 8px;">ART</h2>
+                    </div>
+                </div>
+            </a>
+            <a href="animation.html">
+                <div class="ABOUT_container">
+                    <div class="popdown" id="ABOUT_tab" style="left: 600px;top: -51px ">
+                        <h2 style="padding-top: 8px;">ANIM</h2>
+                    </div>
+                </div>
+            </a>
+            <div id="dropdown_menu">
+                <a href="technical.html">
+                    <div id="TECH_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">TECH</h2>
+                    </div>
+                </a>
+                <a href="art.html">
+                    <div id="ART_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ART</h2>
+                    </div>
+                </a>
+                <a href="about.html">
+                    <div id="ABOUT_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ANIM</h2>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <header>
+            <div id="ANIM_tab" style="top: 50px; left:45%;">
+                <h2>ABOUT</h2>
+            </div>
+            <div class="header_name"><a href="index.html" style="color: inherit">SKYE BAXTER</a></div>
+            <div id="dropdown_symbol" onclick="dropDown()">
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+            </div>
+        </header>
+        <div id="darken">
+            <h2 style="font-size: 100px; position: fixed; right: 0%; padding-right: 50px; margin: 0; cursor: pointer;"
+                onclick="goBack('resume')">X</h2>
+        </div>
+        <!--Footer
+        <footer>
+
+        </footer>-->
+    </div>
+</body>

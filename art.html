@@ -1,0 +1,229 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Skye Baxter's 2D, 3D, and motion graphics artwork.">
+    <meta name="author" content="Skye Baxter">
+    <meta name="keywords" content="Skye, Baxter, Art, Portfolio, Animation">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="img/Skye_Logo.svg" />
+
+    <link href="Skye.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.typekit.net/yku1nyw.css">
+    <script src="SkyeBaxter.js"></script>
+
+    <title>Skye Baxter :)</title>
+
+    <!-- Carousel CSS -->
+    <style>
+        .art_section {
+            margin-top: 250px;
+            margin-bottom: 120px;
+            text-align: center;
+        }
+
+        .carousel_container {
+            margin: auto;
+            width: 80%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .carousel_track {
+            display: flex;
+            transition: transform .5s ease;
+        }
+
+        .carousel_item {
+            min-width: 400px;
+            margin: 20px;
+        }
+
+        .carousel_item img {
+            width: 100%;
+            border-radius: 16px;
+            border: 8px solid #0251a3;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .carousel_item img:hover {
+            transform: scale(1.05);
+            border-color: #e7555d;
+        }
+
+        .carousel_button {
+            position: absolute;
+            top: 45%;
+            transform: translateY(-50%);
+            font-size: 60px;
+            font-weight: bold;
+            color: #e7555d;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .carousel_button.left {
+            left: -50px;
+        }
+
+        .carousel_button.right {
+            right: -50px;
+        }
+    </style>
+</head>
+
+<body style="min-height:900px;">
+    <div class="container">
+
+        
+
+        <!-- ====================== CAROUSELS !!!!====================== -->
+        <!-- ENVIRONMENT -->
+        <div class="art_section">
+            <h2 style="color:#0251a3;">ENVIRONMENT</h2>
+            <div class="carousel_container">
+                <div class="carousel_button left" onclick="slide('env', -1)">&#8249;</div>
+
+                <div class="carousel_track" id="carousel_env">
+                    <div id = "1" class="carousel_item"><img src="img/Environment/Cave.png" onclick="isolate('1')"></div>
+                    <div id = "2"class="carousel_item"><img src="img/Environment/Sidewalk.png" ></div>
+                    <div id = "3"class="carousel_item"><img src="img/Environment/Jungle.png"></div>
+                </div>
+
+                <div class="carousel_button right" onclick="slide('env', 1)">&#8250;</div>
+            </div>
+        </div>
+
+        <!-- CHARACTER -->
+        <div class="art_section">
+            <h2 style="color:#0251a3;">CHARACTER</h2>
+            <div class="carousel_container">
+                <div class="carousel_button left" onclick="slide('char', -1)">&#8249;</div>
+
+                <div class="carousel_track" id="carousel_char">
+                    <div class="carousel_item"><img src="img/Character/Cultist.png"></div>
+                    <div class="carousel_item"><img src="img/Character/Coop_Ref.gif"></div>
+                    <div class="carousel_item"><img src="img/Character/Hew.png"></div>
+                </div>
+
+                <div class="carousel_button right" onclick="slide('char', 1)">&#8250;</div>
+            </div>
+        </div>
+
+        <!-- TRADITIONAL -->
+        <div class="art_section">
+            <h2 style="color:#0251a3;">TRADITIONAL</h2>
+            <div class="carousel_container">
+                <div class="carousel_button left" onclick="slide('trad', -1)">&#8249;</div>
+
+                <div class="carousel_track" id="carousel_trad">
+                    <div class="carousel_item"><img src="img/Traditional/Blades.JPG"></div>
+                     <div class="carousel_item"><img src="img/Traditional/Frankenstein.jpg"></div>
+                    <div class="carousel_item"><img src="img/Traditional/Hands.jpg"></div>
+                </div>
+
+                <div class="carousel_button right" onclick="slide('trad', 1)">&#8250;</div>
+            </div>
+        </div>
+
+        <!-- OTHER -->
+        <div class="art_section">
+            <h2 style="color:#0251a3;">OTHER</h2>
+            <div class="carousel_container">
+                <div class="carousel_button left" onclick="slide('other', -1)">&#8249;</div>
+
+                <div class="carousel_track" id="carousel_other">
+                    <div class="carousel_item"><img src="img/Other/Tangerine.jpg"></div>
+                    <div class="carousel_item"><img src="img/Other/Skateboard.png"></div>
+                    <div class="carousel_item"><img src="img/Other/Deer.jpg"></div>
+                </div>
+
+                <div class="carousel_button right" onclick="slide('other', 1)">&#8250;</div>
+            </div>
+        </div>
+
+        
+
+    </div>
+
+    <!-- carousel thing -->
+    <script>
+        const positions = { env: 0, char: 0, trad: 0, other: 0 };
+
+        function slide(name, direction) {
+            const track = document.getElementById("carousel_" + name);
+            const items = track.children.length;
+
+            positions[name] += direction;
+
+            if (positions[name] < 0) positions[name] = items - 1;
+            if (positions[name] >= items) positions[name] = 0;
+
+            const scrollAmount = -positions[name] * 440; /* item width + margin */
+
+            track.style.transform = "translateX(" + scrollAmount + "px)";
+        }
+    </script>
+    <!-- ============= HEADER ============= -->
+        <div id="tabs">
+            <a href="technical.html">
+                <div class="TECH_container">
+                    <div class="popdown" id="TECH_tab" style=" left: 200px; top: -32px">
+                        <h2 style="padding-top: 8px;">TECH</h2>
+                    </div>
+                </div>
+            </a>
+            <a href="about.html">
+                <div class="ART_container">
+                    <div class="popdown" id="ART_tab" style=" left: 400px; top: -40px">
+                        <h2 style="padding-top: 8px;">ABOUT</h2>
+                    </div>
+                </div>
+            </a>
+            <a href="animation.html">
+                <div class="ABOUT_container">
+                    <div class="popdown" id="ABOUT_tab" style=" left: 600px; top: -51px">
+                        <h2 style="padding-top: 8px;">ANIM</h2>
+                    </div>
+                </div>
+            </a>
+
+            <div id="dropdown_menu">
+                <a href="technical.html">
+                    <div id="TECH_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">TECH</h2>
+                    </div>
+                </a>
+                <a href="animation.html">
+                    <div id="ART_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ANIM</h2>
+                    </div>
+                </a>
+                <a href="about.html">
+                    <div id="ABOUT_drop">
+                        <h2 style="padding-top: 8px; font-size: 30px;">ABOUT</h2>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <header>
+            <div id="ANIM_tab" style="top: 50px; left:45%;">
+                <h2>ART</h2>
+            </div>
+            <div class="header_name"><a href="index.html" style="color: inherit">SKYE BAXTER</a></div>
+            <div id="dropdown_symbol" onclick="dropDown()">
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+                <div class="dropdown_lines"></div>
+            </div>
+        </header>
+<!-- DARK OVERLAY -->
+        <div id="darken"> 
+            <h2 style="font-size: 100px; position: fixed; right: 0%; padding-right: 50px; margin: 0; cursor: pointer;"
+                onclick="goBackArt('1')">X</h2>
+        </div>
+</body>
+</html>
